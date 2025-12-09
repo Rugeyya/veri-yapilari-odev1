@@ -1,0 +1,7 @@
+#ifndef CONSTANTS_HPP
+#define CONSTANTS_HPP
+
+#define SCREEN_WIDTH 100
+#define SCREEN_HEIGHT 25
+
+#endif

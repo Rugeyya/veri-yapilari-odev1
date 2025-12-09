@@ -1,0 +1,23 @@
+Bu proje Veri Yapıları dersi için hazırlanmıştır. 
+Program MinGW C++ ile derlenmek üzere tasarlanmıştır. 
+
+Projenin temel yapısı iki yönlü bağlı liste ve her düğüm içinde tutulan 
+tek yönlü bağlı liste şeklindedir. Düğümler Triangle, Rectangle ve Star 
+gibi şekilleri rastgele oluşturur. Şekiller kalıtım ve polimorfizm 
+kullanılarak soyut Shape sınıfından türetilmiştir.
+
+Program açılışta kullanıcıya rastgele oluşturma veya kaydedilmiş sahneyi 
+yükleme seçenekleri sunar. Ekran 100x25 karakterden oluşan bir dizi ile 
+oluşturulmuş olup, şekiller z-değerine göre çizilir. Kullanıcı W/S ile 
+düğümler arasında gezinir, F ile düğüm içerisine girer, C ile düğüm veya 
+şekil silebilir.
+
+Program kapanmadan önce sahne "scene.txt" dosyasına kaydedilir. 
+Makefile dosyası ile proje kolayca derlenebilir.
+
+kodum
+ mingw32-make derle
+bin\Program.exe    komutuyla çalışıyor.
+
+
+-- G231210555
